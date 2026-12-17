@@ -11,6 +11,8 @@ til/
 │   ├── images/
 │   │   └── md.png 
 │   └── md-code-formatting.md
+├── hpc-ml/
+│   └── graphics-cards-training-ai.md
 ├── kubernetes/
 │   ├── containers-pods-replicasets-deployments.md
 │   ├── imagepullbackoff-rollout-undo.md
@@ -19,6 +21,9 @@ til/
 ```
 
 ## Entries
+
+### High-Performance Computing and Machine Learning
+- [Why Are GPUs Used to Train AI Instead of CPUs?](til/hpc-ml/graphics-cards-training-ai.md)
 
 ### Kubernetes
 - [How containers, Pods, ReplicaSets, and Deployments fit together](til/kubernetes/containers-pods-replicasets-deployments.md)
